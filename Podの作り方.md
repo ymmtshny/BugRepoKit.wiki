@@ -87,6 +87,8 @@ pod lib lint BugRepoKit.podspec
 
 ## README.mdの編集
 
+## ソースコードの配置
+Pod/Classes/ReplaceMe.swiftを削除し、同階層のPod/Classes/以下に自作のライブラリファイルを配置します。
 
 ## 参考
 [CocoaPodsに自作ライブラリを登録](http://qiita.com/taji-taji/items/e23373f9b8124de728a2)
