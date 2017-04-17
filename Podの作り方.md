@@ -20,13 +20,13 @@ To learn more about creating a new pod, see `http://guides.cocoapods.org/making/
 $ gem install colored2
 ```
 
+## もう一度トライ
 ```
 macbookair:Desktop shinyayamamoto$ pod lib create BugRepoKit
 Cloning `https://github.com/CocoaPods/pod-template.git` into `BugRepoKit`.
 Configuring BugRepoKit template.
 security: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.
 
-## もう一度トライ
 ------------------------------
 
 To get you started we need to ask a few questions, this should only take a minute.
