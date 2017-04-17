@@ -78,3 +78,15 @@ Pod installation complete! There are 2 dependencies from the Podfile and 2 total
 To learn more about the template see `https://github.com/CocoaPods/pod-template.git`.
 To learn more about creating a new pod, see `http://guides.cocoapods.org/making/making-a-cocoapod`.
 ```
+
+## podspecを編集しよう。
+編集後、チェックする。
+```
+pod lib lint BugRepoKit.podspec
+```
+
+## README.mdの編集
+
+
+## 参考
+[CocoaPodsに自作ライブラリを登録](http://qiita.com/taji-taji/items/e23373f9b8124de728a2)
