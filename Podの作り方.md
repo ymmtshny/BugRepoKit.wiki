@@ -1,4 +1,3 @@
-#Podの作り方
 
 ```
 macbookair:Desktop shinyayamamoto$ pod lib create BugRepoKit
@@ -14,4 +13,9 @@ Configuring BugRepoKit template.
 
 To learn more about the template see `https://github.com/CocoaPods/pod-template.git`.
 To learn more about creating a new pod, see `http://guides.cocoapods.org/making/making-a-cocoapod`.
+```
+
+colored2が無いよとのことなので、
+```
+$ gem install colored2
 ```
